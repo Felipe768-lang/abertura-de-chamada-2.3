@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+  <head>
+   <meta charset="UTF-8">
+   <link href="style.css" rel="stylesheet">
+   <title>Chamado Técnico</title>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  </head>
+
+  <body>
+
+    <h1>Abertura de chamado técnico</h1>
+
+    <form action="https://formsubmit.co/marcos.reiter1976@gmail.com" method="POST" enctype="multipart/form-data">
+
+      <h3>Sala:</h3>
+      <select name="Sala" required> 
+        <option value="">Selecione a sala</option>
+        <option>A01</option><option>A02</option><option>A03</option><option>A04</option><option>A05</option><option>A06</option>
+        
+        <option>B01</option><option>B02</option><option>B03</option><option>B04</option>
+
+        <option>C01</option><option>C02</option><option>C03</option><option>C04</option>
+ 
+        <option>D01</option><option>D02</option><option>D03</option><option>D04</option><option>D05</option><option>D06</option><option>D07</option>
+        
+        <option>E01</option><option>E02</option><option>E03</option><option>E04</option><option>E05</option><option>E06</option><option>E07</option>
+        <option>E08</option><option>E09</option><option>E10</option><option>E11</option><option>E12</option>
+
+        <option>F01</option><option>F02</option><option>F03</option><option>F04</option>
+
+        <option>G01</option><option>G02</option>
+
+        <option>H01</option><option>H02</option><option>H03</option><option>H04</option>
+
+      </select>
+      <h3>Professor:</h3>
+      <select name="Professor" required>
+        <option value="">Selecione o(a) professor(a)</option>
+        
+        <option>Alcides Franke</option>
+        <option>Alesandra Daniela Hein</option>
+        <option>Alilian Maikeline Vitória dos Santos</option>
+        <option>Ana Caroline dos Santos</option>
+        <option>Andrea Karsten Coelho Corrêa</option>
+        <option>Andreia Sheila Zatelli Fiamoncini</option>
+        <option>Bruna Hamann</option>
+        <option>Camila Beschinock</option>
+        <option>Camila Rafaelli Dalmaso</option>
+        <option>Camila Santos Avelar Costa</option>
+        <option>Carlos José Correa Dias</option>
+        <option>Carin Petter</option>
+        <option>Cátia Hackbarth Kienen</option>
+        <option>Charles Wosniak</option>
+        <option>Claudia Martins Kinzel</option>
+        <option>Cláudio Werling</option>
+        <option>Daniel Castro Oltramari</option>
+        <option>Dionatan Miguel Fiorin Konageski</option>
+        <option>Elaine Aparecida dos Santos</option>
+        <option>Endrigo Gustavo de Oliveira Knetsch</option>
+        <option>Fernanda Marta da Silva</option>
+        <option>Gabriela Steinert</option>
+        <option>Gustavo Bastida Bernal</option>
+        <option>Henrique Alberto Antunes Stahnke</option>
+        <option>Janiele Cristofoletti</option>
+        <option>Jaqueline Correa Rausch</option>
+        <option>Jaqueline da Cunha</option>
+        <option>Jaqueline Frida Guedes</option>
+        <option>Jéssica Laiz Dalabona Nardelli</option>
+        <option>Jéssica Maria Capeleti de Jesus</option>
+        <option>Joana Wachholz Kraft</option>
+        <option>Joelma Bressanini</option>
+        <option>José Avelino da Silva</option>
+        <option>Lilian do Socorro Bezerra da Silva Lozardo</option>
+        <option>Lucelia Siminhuk</option>
+        <option>Luciana Gonçalves de Souza</option>
+        <option>Márcia Theis Thurow</option>
+        <option>Marcos Alberto Reiter</option>
+        <option>Marcos Roberto Zibell</option>
+        <option>Margareth Korn</option>
+        <option>Marilise Dencker Kock</option>
+        <option>Marlene Bezerra da Silva Souza</option>
+        <option>Marlon Pickler Buss</option>
+        <option>Michele Tatiane Mewius Marques</option>
+        <option>Neuza Costa dos Santos</option>
+        <option>Patrícia Barbosa de Fontes</option>
+        <option>Rafael Schroeder</option>
+        <option>Raquel Schmidt</option>
+        <option>Renan Vilela</option>
+        <option>Rosimeri Knopf</option>
+        <option>Sandra Denise Bublitz Borchardt</option>
+        <option>Sheila Cintia Steinert</option>
+        <option>Silmara Freita Backes</option>
+        <option>Silvera Hansen</option>
+        <option>Simone Marclei Scheffler Gallon</option>
+        <option>Solange Carvalho</option>
+        <option>Stefanie Behling</option>
+        <option>Steffanie Carvalho de Andrade Jung</option>
+        <option>Sueli da Silva</option>
+        <option>Tainara Voigt</option>
+        <option>Thiago Fernando Silva</option>
+        <option>Vanessa Kohls Schubert</option>
+        <option>Viviane Maria Borchardt</option>
+        <option>Wudoane Eliandra da Silvasa</option>
+      
+      </select>
+
+      <h3>Descrição:</h3>
+      <input type="text" name="Defeito" placeholder="Descreva o problema" required>
+    
+      <h3>Seu nome:</h3>
+      <input type="text" name="nome" required>
+
+      <h3>Seu email:</h3>
+      <input type="email" name="email" required>
+
+      <br><br>
+
+      <!-- BOTÃO DE TIRAR FOTO -->
+      <div class="upload-box">
+        <label for="camera" class="btn-upload">📸 Tirar foto</label>
+        <input type="file" id="camera" accept="image/*" capture="environment">
+      </div>
+      <br>
+      <br>
+      <button type="submit">Enviar</button> 
+
+    </form>
+
+  </body>
+</html>
